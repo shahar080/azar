@@ -23,7 +23,7 @@
 
 1. Clone the repo
    ```sh
-   git clone git@bitbucket.org:Shahar0080/azar.git
+   git clone git@ssh.bitbucket.org:Shahar0080/azar.git
    ```
 2. Client setup:
     1. Move to the client directory

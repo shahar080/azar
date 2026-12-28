@@ -7,6 +7,6 @@ pipelines:
           clone:
             enabled: false
           script:
-            - git clone --bare git@bitbucket.org:Shahar0080/azar.git
+            - git -c core.sshCommand="ssh -o HostKeyAlias=bitbucket.org" clone --bare git@ssh.bitbucket.org:Shahar0080/azar.git
             - cd azar.git
             - git push --mirror git@github.com:shahar080/azar.git
